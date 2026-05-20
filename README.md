@@ -17,3 +17,6 @@ A simple menu-driven calculator built using C language.
 
 ## Language
 C Programming
+## Sample Output
+
+![Output](Screenshot.png)
